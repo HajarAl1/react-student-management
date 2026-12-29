@@ -46,7 +46,7 @@ Les données sont gardées en mémoire avec `useState` : elles disparaissent qua
 
 - Enregistrer les données avec `localStorage` ou une API
 - Ajouter une recherche par nom ou par filière
-- Améliorer le design de l'interface
+
 
 ## Auteure
 
