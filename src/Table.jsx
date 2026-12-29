@@ -114,7 +114,7 @@ function GestionEtudiants() {
 
       <h2>Liste des étudiants</h2>
 
-      <table border="1" cellPadding="8">
+      <table>
         <thead>
           <tr>
             <th>Sélection</th>
@@ -152,6 +152,7 @@ function GestionEtudiants() {
 
                 <button
                   type="button"
+                  className="supprimer"
                   onClick={() => handleSupprimer(index)}
                 >
                   Supprimer
@@ -168,7 +169,7 @@ function GestionEtudiants() {
         Modifier la sélection
       </button>
 
-      <button type="button" onClick={handleSupprimerSelection}>
+      <button type="button" className="supprimer" onClick={handleSupprimerSelection}>
         Supprimer la sélection
       </button>
     </>
