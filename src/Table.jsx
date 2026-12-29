@@ -133,6 +133,7 @@ function GestionEtudiants() {
                   type="radio"
                   name="etudiant"
                   checked={selection === index}
+                  disabled={modeModification}
                   onChange={() => setSelection(index)}
                 />
               </td>
